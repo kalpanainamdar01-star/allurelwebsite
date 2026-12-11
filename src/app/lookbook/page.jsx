@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function LookbookPage() {
   return (
-    <main>
+    <main className="lookbook-page">
       <PageIntro
         eyebrow="A study in detail"
         title="The All Allurel lookbook"

@@ -272,7 +272,6 @@ footer .fl small{display:block;font:300 11px var(--font-body),sans-serif;letter-
 @media(max-width:560px){.collection-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.product-page{padding:calc(88px + env(safe-area-inset-top,0px)) 5vw 56px}.product-breadcrumbs{gap:7px;margin-bottom:16px;font-size:13px}.product-page-main{grid-template-columns:1fr;gap:20px}.product-page-image{aspect-ratio:4/4.7;max-height:58vh}.product-information h1{font-size:clamp(34px,9vw,48px)}.product-description{margin-bottom:18px}.product-price-block{padding:12px 0}.product-enquiry-note{margin:14px 0}.product-related-section{padding-top:48px}.product-related-section .section-heading{margin-bottom:26px}}
 @media(max-width:560px){.product-related-section .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-related-section .collection-card h3{font-size:19px;margin-top:11px}}
-@media(max-width:700px){.mos-preview{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(180px,55vw))}}
 .bt h2{font-size:clamp(38px,5.4vw,72px)}
 img.sl{width:100%;height:100%}
 .hero .sl{object-position:center 18%}
@@ -393,11 +392,16 @@ form .btn{cursor:pointer;font:inherit;font-weight:500;justify-self:start}
   .hero-banner h1{max-width:15ch;margin:0 auto;font-size:clamp(43px,9vw,68px);line-height:.94}
   .hero-ornament{margin:16px auto 10px}
   .hero-banner .hero-banner-description{margin:0 auto 22px;font-size:16px}
-  .hero-banner .hero-contact-actions{right:10px;bottom:10px;gap:7px}
-  .hero-banner .contact-icon{width:42px;height:42px}
-  .hero-banner .contact-icon svg{width:18px;height:18px}
+  .hero-banner .hero-contact-actions{right:10px;bottom:10px;gap:10px}
+  .hero-banner .contact-icon{width:54px;height:54px}
+  .hero-banner .contact-icon svg{width:24px;height:24px}
   .hero.hero-banner>.hero-banner-dots{bottom:15px}
 }
+  @media(max-width:700px){
+    .mos-preview{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(180px,55vw))}
+    .mos-preview .m1{grid-column:1/3;grid-row:auto}
+    .mos-preview .m2,.mos-preview .m3{grid-column:auto;grid-row:auto}
+  }
 @media(max-width:480px){
   .hero.hero-banner{min-height:700px}
   .hero-banner .hero-banner-description{max-width:30ch;line-height:1.55}
